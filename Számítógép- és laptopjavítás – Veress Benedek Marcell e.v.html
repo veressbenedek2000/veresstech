@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Számítógép- és laptopjavítás – Veress Benedek Marcell e.v.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0ec;--surface:#fbfbf8;--ink:#15202b;--muted:#53606c;--line:#c9cfc6;--accent:#f0a500;--accent-ink:#15202b;--green:#0e5c4a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171d;--surface:#18222b;--ink:#eaeee9;--muted:#9aa7b2;--line:#2c3945;--accent:#f5b21a;--green:#4fc3a1}}
+:root[data-theme="dark"]{--bg:#10171d;--surface:#18222b;--ink:#eaeee9;--muted:#9aa7b2;--line:#2c3945;--accent:#f5b21a;--green:#4fc3a1}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
+.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.15rem;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 64px}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:46ch;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{transform:translateY(-1px)}
+.ticket{background:var(--surface);border:2px solid var(--ink);border-radius:10px;padding:22px;position:relative;transform:rotate(1.2deg);box-shadow:6px 6px 0 var(--accent)}
+.ticket h3{font-size:1.1rem;margin-bottom:12px;border-bottom:2px dashed var(--line);padding-bottom:10px}
+.ticket dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.95rem}
+.ticket dt{color:var(--muted)}
+.ticket dd{margin:0;font-weight:500}
+.stamp{display:inline-block;margin-top:14px;padding:4px 12px;border:2px solid var(--green);color:var(--green);border-radius:4px;font-weight:600;transform:rotate(-3deg)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:10px}
+section>.wrap>p.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s;max-width:720px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:600}
+.steps b{display:block}
+.steps span{color:var(--muted)}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:420px;background:var(--surface);border:1px solid var(--line)}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line)}
+th{font-family:"Bricolage Grotesque",sans-serif}
+td:last-child{font-weight:600;white-space:nowrap}
+.note{font-size:.9rem;color:var(--muted);margin-top:12px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.contact a.big{font-family:"Bricolage Grotesque",sans-serif;font-size:1.5rem;font-weight:800;text-decoration:none;border-bottom:3px solid var(--accent)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-bottom:40px}.ticket{transform:none}nav a{margin:0 14px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#">Veress Benedek Marcell e.v.</a>
+    <nav aria-label="Fő menü"><a href="#szolgaltatasok">Szolgáltatások</a><a href="#menet">Hogyan zajlik</a><a href="#arak">Árak</a><a href="#kapcsolat">Kapcsolat</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Megjavítom a gépét, mielőtt elveszne a munkája.</h1>
+      <p class="lead">Számítógép- és laptopjavítás, vírusirtás, adatmentés, gyorsítás és egyedi gépépítés Budapesten, szükség esetén helyszíni javítással. A hibafelmérés ingyenes, ha megrendeli a javítást. Javítás csak az Ön jóváhagyása után.</p>
+      <div class="btns">
+        <a class="btn main" href="tel:+36300803868">Hívjon: +36 30 080 3868</a>
+        <a class="btn" href="#szolgaltatasok">Mit javítok?</a>
+      </div>
+    </div>
+    <aside class="ticket" aria-label="Minta javítási lap">
+      <h3>Javítási lap – minta</h3>
+      <dl>
+        <dt>Eszköz</dt><dd>Laptop, nem kapcsol be</dd>
+        <dt>Hiba</dt><dd>Hibás töltőcsatlakozó</dd>
+        <dt>Árajánlat</dt><dd>Telefonon, javítás előtt</dd>
+        <dt>Átfutás</dt><dd>1–2 munkanap</dd>
+      </dl>
+      <span class="stamp">Garanciális</span>
+    </aside>
+  </div>
+</div>
+
+<section id="szolgaltatasok"><div class="wrap">
+  <h2>Amiben segítek</h2>
+  <p class="sub">Asztali gépek és laptopok, otthoni és kisvállalati használatra.</p>
+  <div class="grid">
+    <div class="card"><h3>Hardverjavítás</h3><p>Alaplap, töltőcsatlakozó, billentyűzet, képernyő, ventilátor, hűtés. Alkatrészcsere és pasztacsere.</p></div>
+    <div class="card"><h3>Vírusirtás</h3><p>Lassú, felugró ablakos vagy zsarolóvírus-gyanús gép megtisztítása és levédése.</p></div>
+    <div class="card"><h3>Adatmentés</h3><p>Fényképek, dokumentumok mentése sérült vagy nem induló merevlemezről, SSD-ről.</p></div>
+    <div class="card"><h3>Gyorsítás, SSD-csere</h3><p>Lassú gép újraélesztése: SSD, több memória, Windows-telepítés, programok beállítása.</p></div>
+    <div class="card"><h3>Windows-telepítés</h3><p>Tiszta telepítés, illesztőprogramok, frissítések, az Ön programjaival együtt.</p></div>
+    <div class="card"><h3>Kisvállalati támogatás</h3><p>Irodai gépek karbantartása, hálózat és nyomtató beállítása havi vagy eseti megbízással.</p></div>
+    <div class="card"><h3>Egyedi számítógépépítés</h3><p>Otthoni, irodai vagy játékra szánt gép az Ön igényei és kerete szerint: alkatrészválasztás, összeszerelés, telepítés, tesztelés.</p></div>
+    <div class="card"><h3>Helyszíni javítás</h3><p>Ha nem tudja behozni a gépet, kijövök hozzá: otthonra vagy irodába. A kisebb hibák sokszor a helyén megoldhatók.</p></div>
+  </div>
+</div></section>
+
+<section id="menet"><div class="wrap">
+  <h2>Hogyan zajlik a javítás?</h2>
+  <p class="sub">Egyszerű, átlátható folyamat, meglepetések nélkül.</p>
+  <ol class="steps">
+    <li><div><b>Felveszi velem a kapcsolatot</b><span>Telefonon vagy e-mailben leírja a hibát, megbeszéljük az átadást.</span></div></li>
+    <li><div><b>Hibafelmérés</b><span>Megvizsgálom a gépet, és megmondom, mi a baj és mennyibe kerülne.</span></div></li>
+    <li><div><b>Ön dönt</b><span>Csak az elfogadott árajánlat után kezdek hozzá. Ha megrendeli a javítást, a felmérés ingyenes, ha nem, a felmérés díja 10 000 Ft.</span></div></li>
+    <li><div><b>Javítás és átadás</b><span>A kész gépet átadáskor együtt kipróbáljuk. A javításra garanciát vállalok.</span></div></li>
+  </ol>
+</div></section>
+
+<section id="arak"><div class="wrap">
+  <h2>Tájékoztató árak</h2>
+  <p class="sub">A végső ár a hibától és az alkatrésztől függ, ezt mindig javítás előtt megbeszéljük.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Szolgáltatás</th><th>Ár-tól</th></tr></thead>
+    <tbody>
+      <tr><td>Hibafelmérés, ha megrendeli a javítást</td><td>Ingyenes</td></tr>
+      <tr><td>Hibafelmérés, ha nem kéri a javítást</td><td>10 000 Ft</td></tr>
+      <tr><td>Vírusirtás, tisztítás</td><td>15 000 Ft</td></tr>
+      <tr><td>Windows-telepítés</td><td>14 500 Ft</td></tr>
+      <tr><td>Laptop belső tisztítás, pasztacsere</td><td>14 500 Ft</td></tr>
+      <tr><td>SSD-csere és adatátvitel</td><td>17 000 Ft + alkatrész</td></tr>
+      <tr><td>Adatmentés</td><td>Egyedi árajánlat</td></tr>
+      <tr><td>Egyedi számítógépépítés</td><td>Egyedi árajánlat</td></tr>
+      <tr><td>Helyszíni javítás, kiszállás Budapesten belül</td><td>4 999 Ft</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Az árak a munkadíjat tartalmazzák, az alkatrész ára külön számít. A végső árat mindig javítás előtt megbeszéljük.</p>
+</div></section>
+
+<section id="kapcsolat"><div class="wrap">
+  <h2>Kapcsolat</h2>
+  <p class="sub">Hívjon vagy írjon, általában még aznap visszajelzek.</p>
+  <div class="contact">
+    <div><p><b>Telefon</b></p><a class="big" href="tel:+36300803868">+36 30 080 3868</a></div>
+    <div><p><b>E-mail</b></p><a class="big" href="mailto:veressmarcel@gmail.com">veressmarcel@gmail.com</a></div>
+    <div><p><b>Személyes átvételi pont</b></p><p>1192 Budapest, Esze Tamás utca 19.<br>Átadás és átvétel előre egyeztetett időpontban, kérjen időpontot telefonon. Helyszíni javítást is vállalok, ennek feltételeit telefonon egyeztetjük.</p></div>
+  </div>
+</div></section>
+
+<div class="wrap"><footer>© 2026 Veress Benedek Marcell egyéni vállalkozó · Nyilvántartási szám: 12345678 · Adószám: 91233233-1-42</footer></div>
+</body>
+</html>
